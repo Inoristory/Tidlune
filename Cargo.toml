@@ -1,6 +1,6 @@
 [package]
 name = "tidlune"
-version = "4.1.0"
+version = "4.1.1"
 edition = "2024"
 description = "Tidlune desktop organizer for Windows"
 license = "MIT"

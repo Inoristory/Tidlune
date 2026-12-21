@@ -29,7 +29,9 @@ pub fn recover() {
 }
 
 pub fn register_verb() {
-    // Keep the installed version's shell entries intact.
+    if !shell::set_desktop_verbs(&super::text(T::DesktopVerb), &super::text(T::DesktopPortalVerb)) {
+        report::log("Tidlune desktop menu registration failed");
+    }
 }
 
 pub fn new_fence() {

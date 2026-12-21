@@ -31,10 +31,10 @@ fn main() {
         r.set("ProductName", "Tidlune");
         r.set("FileDescription", "Tidlune Desktop Organizer");
         r.set("OriginalFilename", "Tidlune.exe");
-        r.set("ProductVersion", "4.1.0");
-        r.set("FileVersion", "4.1.0");
-        r.set_version_info(winresource::VersionInfo::PRODUCTVERSION, 0x0004_0001_0000_0000);
-        r.set_version_info(winresource::VersionInfo::FILEVERSION, 0x0004_0001_0000_0000);
+        r.set("ProductVersion", "4.1.1");
+        r.set("FileVersion", "4.1.1");
+        r.set_version_info(winresource::VersionInfo::PRODUCTVERSION, 0x0004_0001_0001_0000);
+        r.set_version_info(winresource::VersionInfo::FILEVERSION, 0x0004_0001_0001_0000);
         r.set_manifest_file("assets/app.manifest");
         r.compile().expect("resource compilation failed");
     }

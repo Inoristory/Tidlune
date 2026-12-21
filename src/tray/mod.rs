@@ -181,7 +181,7 @@ fn menu_at(h: HWND) {
         a.sub(m, T::Language, l, g::GLOBE);
         a.entry(m, 10, T::PrivacyOn, a.cfg.privacy.on, g::HIDE);
         a.entry(m, 2, T::SortNow, false, g::SORT);
-        item(m,316,"查看更新（私有 GitHub）",false);
+        item(m,316,"查看更新（GitHub）",false);
         a.entry(m, 5, T::About, false, g::INFO);
         separator(m);
         a.entry(m, 6, T::Quit, false, g::CLOSE);

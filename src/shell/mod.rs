@@ -25,7 +25,7 @@ pub use dnd::{DragImage, drag_out, drop_target};
 pub use icons::draw_icon;
 pub use link::{folder_target, link_info, link_into, located};
 pub use ops::{delete, transfer, transfer_to};
-pub use reg::{NEW_ARG, PORTAL_ARG, RELAUNCH_ARG, UNINSTALL_ARG, cloud_roots, games, light_theme, machine};
+pub use reg::{set_desktop_verbs, NEW_ARG, PORTAL_ARG, RELAUNCH_ARG, UNINSTALL_ARG, cloud_roots, games, light_theme, machine};
 use std::path::{Path, PathBuf};
 pub use verbs::{face, locate, open_with, pick_icon, properties};
 pub use watch::{Watch, notify_moved};

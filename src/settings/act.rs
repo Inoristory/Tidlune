@@ -221,7 +221,7 @@ fn perform(h: HWND, act: rows::Act) {
             }
         }
         Autostart | AutoUpdate => {
-            crate::trial::notice("Tidlune 暂未启用开机启动和自动更新。点击检查更新，登录 GitHub 后下载 ZIP 与校验文件。", false);
+            crate::trial::notice("Tidlune 暂未启用开机启动和自动更新。点击检查更新，从 GitHub 下载 ZIP 与校验文件。", false);
         }
         Check => {
             if let Some(t) = tray::hwnd() {

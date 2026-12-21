@@ -3,7 +3,7 @@ $ErrorActionPreference='Stop'
 if(!$Package){
  Add-Type -AssemblyName System.Windows.Forms
  $picker=New-Object Windows.Forms.OpenFileDialog
- $picker.Title='选择从 Tidlune 私有发布页下载的 ZIP，校验文件须在同一目录'
+ $picker.Title='选择从 Tidlune 发布页下载的 ZIP，校验文件须在同一目录'
  $picker.Filter='Tidlune|Tidlune-*-x64.zip'
  if($picker.ShowDialog() -ne 'OK'){return}
  $Package=$picker.FileName

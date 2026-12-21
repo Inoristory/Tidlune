@@ -26,10 +26,10 @@
 只读命令 --summary 按当前配置统计，--summary-default 按初始四分类统计，--preview 用对话框显示当前统计。
 
 更新
-在托盘点击“查看更新（私有 GitHub）”，登录有权限的 GitHub 账号，下载 ZIP 和同名 .sha256 文件到同一目录。完全退出程序，运行现有目录中的 update.cmd 并选择新 ZIP。仅升级主程序，旧版备份为 Tidlune.exe.版本号.bak。校验值用于发现损坏，不代表作者签名。仅使用可信发布页的文件。
+在托盘点击“查看更新（GitHub）”，下载 ZIP 和同名 .sha256 文件到同一目录。完全退出程序，运行现有目录中的 update.cmd 并选择新 ZIP。仅升级主程序，旧版备份为 Tidlune.exe.版本号.bak。校验值用于发现损坏，不代表作者签名。仅使用可信发布页的文件。
 
 备份与回退
-首次运行将复制 %LOCALAPPDATA%\SeasideNativeTrial 中的旧版配置和分区文件。新旧版本数据之后各自独立。若回到旧版，请退出 Tidlune 再启动原程序。
+配置和分区文件位于 %LOCALAPPDATA%\Tidlune。双击桌面小鲸鱼即可打开控制中心。
 4.1 沿用旧版配置，首次启动时如已有配置，会将原文件备份至
 %LOCALAPPDATA%\Tidlune\before-tidlune-4.1.json
 若要恢复，完全退出应用，先另存同目录中的 config.json，再将备份复制为 config.json，最后启动 Tidlune。备份只含配置。切勿同时启动两个版本。

@@ -1,5 +1,5 @@
-## Nouveautés de Tidlune 4.1.0
+## Nouveautés de Tidlune 4.1.1
 
-### Nouveautés
-- Nouvelle icône de baleine.
-- Migration et mise à jour locale.
+### Bureau
+- Menus du bureau liés à Tidlune.
+- Icône du raccourci mise à jour.
